@@ -1,16 +1,34 @@
-## Hi there 👋
+# Привет, я Наталья 👋
 
-<!--
-**IvanovaNatalya-python/IvanovaNatalya-python** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Я изучаю программирование на Python и делаю учебные проекты, которые помогают лучше понять алгоритмы, работу с данными и автоматизацию рутины.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Чем я занимаюсь
+
+- 🐍 Осваиваю **Python** и основы backend-разработки
+- 📊 Интересуюсь анализом данных и визуализацией
+- 🧠 Учусь решать алгоритмические задачи
+- 🧪 Пробую оформлять проекты правильно: структура, `README`, тесты
+
+---
+
+## 🧰 Технологии и инструменты
+
+- Языки: `Python`
+- Инструменты: `Git`, `GitHub`, `VS Code`
+- Библиотеки: `pandas`, `numpy`, `matplotlib` (на базовом уровне)
+
+---
+
+## 🗂 Некоторые мои проекты
+
+- ❓ **Quiz CLI** — консольная викторина по общим знаниям
+- 📊 **Small Data Experiments** — небольшие эксперименты с данными в Jupyter
+- ⚙️ **Automation Scripts** — скрипты для автоматизации простых задач
+
+> Список проектов будет пополняться по мере обучения.
+
+---
+
+Спасибо, что заглянули на мой профиль! 🙂
